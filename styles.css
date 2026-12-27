@@ -1,0 +1,11 @@
+/* off-white text on black background */
+body {
+    font-family: SpaceGrotesk;
+    background-color: black;
+    color: #FFFFFF
+}
+/* */
+@font-face {
+  font-family: SpaceGrotesk; /* set name */
+  src: url(/home/user/Projects/Web/auyle.pages.dev/fonts/static/SpaceGrotesk-Medium.woff2); /* url of the font */
+}
