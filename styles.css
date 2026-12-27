@@ -4,8 +4,8 @@ body {
     background-color: black;
     color: #FFFFFF
 }
-/* */
+/* Font */
 @font-face {
-  font-family: SpaceGrotesk; /* set name */
-  src: url(./fonts/static/SpaceGrotesk-Medium.woff2); /* url of the font */
+  font-family: SpaceGrotesk;
+  src: url(./fonts/static/SpaceGrotesk-Medium.woff2);
 }
