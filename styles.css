@@ -7,5 +7,5 @@ body {
 /* */
 @font-face {
   font-family: SpaceGrotesk; /* set name */
-  src: url(/home/user/Projects/Web/auyle.pages.dev/fonts/static/SpaceGrotesk-Medium.woff2); /* url of the font */
+  src: url(fonts/static/SpaceGrotesk-Medium.woff2); /* url of the font */
 }
